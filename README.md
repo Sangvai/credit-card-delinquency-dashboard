@@ -2,6 +2,9 @@
 
 SQL and Streamlit analysis of U.S. large-bank consumer credit card balances and risk, covering 2022 Q1 through 2026 Q2. Four 2021 quarters support prior-period comparisons.
 
+### Streamlit demo
+https://credit-card-delinquency-dashboard-cjbpdhkd2knkyvwxdh3cqr.streamlit.app/
+
 ## Run locally
 
 Use Python 3.13. From the project folder in PowerShell:
